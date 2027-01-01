@@ -1,0 +1,8 @@
+{
+  "name": "منصة الدكتور ياسر ضياء الأسدي - Fractures of the Middle Third of Facial Skeleton (Lec 6 Part 1)",
+  "description": "منصة الدكتور ياسر ضياء الأسدي التفاعلية لمحاضرة كسور الثلث الأوسط من هيكل الوجه Fractures of the middle third of facial skeleton بالشرح العراقي الدقيق والطبقات اللونية التسعة والترجمة الحرفية الفصحى والمراجعة المركزة وبنك الأسئلة الشامل",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
