@@ -1,17 +1,17 @@
 // Part 2 of 2 — Topics p5-t1 through p8-t1 (9 unique 16:9 images, zero hallucination, verbatim syncKeywords)
 
-import imgBattleRaccoon from "../assets/images/studio_battle_raccoon_signs_1798609987887.jpg";
-import imgHalo from "../assets/images/studio_csf_halo_bedside_1798609561730.jpg";
-import imgCtAxial from "../assets/images/studio_craniofacial_ct_1798609125747.jpg";
-import imgCtCoronal from "../assets/images/studio_coronal_ct_orbit_1798609564263.jpg";
-import imgForceps from "../assets/images/studio_forceps_mobilization_1798609563562.jpg";
-import imgMmf from "../assets/images/topic_p6t1_mmf_and_4point_orif_1798674995322.jpg";
-import imgOrif from "../assets/images/studio_surgical_orif_1798609126049.jpg";
-import imgLf2Fix from "../assets/images/topic_p6t2_lf2_surgical_fixation_1798619041954.jpg";
-import img2mm from "../assets/images/topic_p7t1_2mm_incisor_show_1798619043340.jpg";
-import imgDonorSkeleton from "../assets/images/topic_p7t2_lf3_graft_sequence_1798674996480.jpg";
-import imgPalatePlate from "../assets/images/studio_palate_transmucosal_1798609990348.jpg";
-import imgSplint from "../assets/images/studio_dental_models_splint_1798609563271.jpg";
+const imgBattleRaccoon = new URL("../assets/images/studio_battle_raccoon_signs_1798609987887.jpg", import.meta.url).href;
+const imgHalo = new URL("../assets/images/studio_csf_halo_bedside_1798609561730.jpg", import.meta.url).href;
+const imgCtAxial = new URL("../assets/images/studio_craniofacial_ct_1798609125747.jpg", import.meta.url).href;
+const imgCtCoronal = new URL("../assets/images/studio_coronal_ct_orbit_1798609564263.jpg", import.meta.url).href;
+const imgForceps = new URL("../assets/images/studio_forceps_mobilization_1798609563562.jpg", import.meta.url).href;
+const imgMmf = new URL("../assets/images/topic_p6t1_mmf_and_4point_orif_1798674995322.jpg", import.meta.url).href;
+const imgOrif = new URL("../assets/images/studio_surgical_orif_1798609126049.jpg", import.meta.url).href;
+const imgLf2Fix = new URL("../assets/images/topic_p6t2_lf2_surgical_fixation_1798619041954.jpg", import.meta.url).href;
+const img2mm = new URL("../assets/images/topic_p7t1_2mm_incisor_show_1798619043340.jpg", import.meta.url).href;
+const imgDonorSkeleton = new URL("../assets/images/topic_p7t2_lf3_graft_sequence_1798674996480.jpg", import.meta.url).href;
+const imgPalatePlate = new URL("../assets/images/studio_palate_transmucosal_1798609990348.jpg", import.meta.url).href;
+const imgSplint = new URL("../assets/images/studio_dental_models_splint_1798609563271.jpg", import.meta.url).href;
 
 export const VISUAL_STUDIO_PART_2 = {
   /* ==================== p5-t1 ==================== */

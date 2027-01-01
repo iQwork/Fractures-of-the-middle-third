@@ -1,16 +1,16 @@
 // Part 1 of 2 — Topics p1-t1 through p4-t3 (10 unique 16:9 images, zero hallucination, verbatim syncKeywords)
 
-import imgButtresses from "../assets/images/topic_p1t1_buttress_system_1798674992398.jpg";
-import imgBlood from "../assets/images/studio_blood_supply_midface_1798609561490.jpg";
-import imgMidfaceBones from "../assets/images/topic_p2t1_midface_bones_1798619038633.jpg";
-import imgLefort from "../assets/images/topic_p2t2_lefort1_and_2_1798674993186.jpg";
-import imgLf2Lf3 from "../assets/images/topic_p3t1_lf2_lf3_disjunction_1798619039526.jpg";
-import imgPalate from "../assets/images/topic_p3t2_hendrickson_palate_1798674993961.jpg";
-import imgClinExam from "../assets/images/topic_p3t3_clinical_exam_palpation_1798619040369.jpg";
-import imgEyeCompare from "../assets/images/studio_eye_pupil_compare_1798609991297.jpg";
-import imgGlobe from "../assets/images/studio_eye_globe_signs_1798609561395.jpg";
-import imgOpenBite from "../assets/images/topic_p4t2_lf1_lf2_clinical_1798674994860.jpg";
-import imgLf3Clin from "../assets/images/topic_p4t3_lf3_clinical_mobility_1798619041647.jpg";
+const imgButtresses = new URL("../assets/images/topic_p1t1_buttress_system_1798674992398.jpg", import.meta.url).href;
+const imgBlood = new URL("../assets/images/studio_blood_supply_midface_1798609561490.jpg", import.meta.url).href;
+const imgMidfaceBones = new URL("../assets/images/topic_p2t1_midface_bones_1798619038633.jpg", import.meta.url).href;
+const imgLefort = new URL("../assets/images/topic_p2t2_lefort1_and_2_1798674993186.jpg", import.meta.url).href;
+const imgLf2Lf3 = new URL("../assets/images/topic_p3t1_lf2_lf3_disjunction_1798619039526.jpg", import.meta.url).href;
+const imgPalate = new URL("../assets/images/topic_p3t2_hendrickson_palate_1798674993961.jpg", import.meta.url).href;
+const imgClinExam = new URL("../assets/images/topic_p3t3_clinical_exam_palpation_1798619040369.jpg", import.meta.url).href;
+const imgEyeCompare = new URL("../assets/images/studio_eye_pupil_compare_1798609991297.jpg", import.meta.url).href;
+const imgGlobe = new URL("../assets/images/studio_eye_globe_signs_1798609561395.jpg", import.meta.url).href;
+const imgOpenBite = new URL("../assets/images/topic_p4t2_lf1_lf2_clinical_1798674994860.jpg", import.meta.url).href;
+const imgLf3Clin = new URL("../assets/images/topic_p4t3_lf3_clinical_mobility_1798619041647.jpg", import.meta.url).href;
 
 export const VISUAL_STUDIO_PART_1 = {
   /* ==================== p1-t1 ==================== */
